@@ -37,6 +37,14 @@ Generative AI documentation demonstrating conceptual and procedural content for 
 
 [View AI Guardian documentation project →](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/ai-documentation/ai-guardian)
 
+### [Support Ticket API — Developer Documentation](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/api-documentation/support-ticket-api)
+
+A REST API documentation sample demonstrating developer-focused content for a fictional support ticket service, including authentication, endpoints, request and response examples, parameters, status codes, and error handling.
+
+**Demonstrates:** REST API documentation · Developer documentation · JSON · HTTP methods and status codes · Authentication · Markdown · Docs-as-code
+
+[View Support Ticket API documentation project →](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/api-documentation/support-ticket-api)
+
 ### [Business Intelligence Calendar — User Guide](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/user-guides/business-intelligence-calendar)
 
 **Demonstrates:** User documentation · Procedural writing · Information architecture · Structured content
