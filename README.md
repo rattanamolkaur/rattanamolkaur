@@ -51,4 +51,4 @@ A REST API documentation sample demonstrating developer-focused content for a fi
 
 [View writing sample →](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/user-guides/business-intelligence-calendar)
 
-> More technical writing samples, including AI documentation and docs-as-code projects, will be added as the portfolio develops.
+
