@@ -45,6 +45,14 @@ A REST API documentation sample demonstrating developer-focused content for a fi
 
 [View Support Ticket API documentation project →](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/api-documentation/support-ticket-api)
 
+### [Star Wars API (SWAPI) — Developer Documentation](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/api-documentation/swapi)
+
+A REST API documentation sample for the public Star Wars API, covering the People resource, GET endpoints, JSON response examples, response parameters, and Postman testing. Includes the original reviewed assignment (PDF).
+
+**Demonstrates:** REST API documentation · API reference writing · JSON · HTTP GET · Postman · Markdown · Docs-as-code
+
+[View SWAPI documentation project →](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/api-documentation/swapi)
+
 ### [Business Intelligence Calendar — User Guide](https://github.com/rattanamolkaur/technical-writing-samples/tree/main/user-guides/business-intelligence-calendar)
 
 **Demonstrates:** User documentation · Procedural writing · Information architecture · Structured content
